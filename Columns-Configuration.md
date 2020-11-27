@@ -3,7 +3,7 @@ Editable DetailsList Columns are of type **IColumnConfig**, a custom interface t
 
 ```
 export interface IColumnConfig extends IColumn {
-    key: string; // _column key_
+    key: string; // column _key_
     text: string; // _column display text_
     editable?: boolean; // _are column fields editable?_
     dataType?: string; // _datatype for column values_
