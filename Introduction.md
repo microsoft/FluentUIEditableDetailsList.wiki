@@ -1,4 +1,4 @@
-### What is FluentUI ## Editable DetailsList?
+### What is FluentUI Editable DetailsList?
 
 FluentUI is a great UI library with some really cool controls, all adhering to Accessibility Standards.
 
