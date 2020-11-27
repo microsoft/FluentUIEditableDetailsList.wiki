@@ -1,3 +1,9 @@
+### What is this about?
+
+FluentUI is a great UI library with some really cool controls, all adhering to Accessibility Standards.
+
+DetailsList control of FluidUI is great when your requirement is a read-only grid. However, it does not offer any in-place editability functionality just yet.
+
 This component(Editable DetailsList) is a wrapper over the existing DetailsList that makes in-place editability work like a dream(among many other new features).
 
 Some of the features of the Editable Grid are:-
