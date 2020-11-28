@@ -1,0 +1,22 @@
+```
+<EditableGrid
+    enableColumnEdit={true}
+    enableSave={true}
+    columns={attachGridValueChangeCallbacks(GridColumnConfig)}
+    layoutMode={DetailsListLayoutMode.justified}
+    selectionMode={SelectionMode.multiple}
+    enableRowEdit={true}
+    enableBulkEdit={true}
+    items={items}
+    enableCellEdit={true}
+    enableExport={true}
+    enableTextFieldEditMode={true}
+    enableGridRowsDelete={true}
+    enableGridRowsAdd={true}
+    height={'70vh'}
+    width={'140vh'}
+    position={'relative'}
+    enableUnsavedEditIndicator={true}
+    onGridSave={onGridSave}
+/>
+```
