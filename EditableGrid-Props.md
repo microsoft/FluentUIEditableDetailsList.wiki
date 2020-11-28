@@ -6,23 +6,20 @@ export interface Props extends IDetailsListProps {
     columns: IColumnConfig[]; // grid columns
     enableExport?: boolean; // true => enable export, false => disable export
     exportFileName?: string; // export file name. This is applicable only if enableExport = true
-    enableSave?: boolean;
-    enableRowEdit?: boolean;
-    enableColumnEdit?: boolean;
-    enableBulkEdit?: boolean;
-    enableCellEdit?: boolean;
-    onGridSelectionChange?: any;
-    onGridUpdate?:any;
-    onGridSave?:any
-    enableGridRowsDelete? : boolean;
-    enableGridRowsAdd?: boolean;
-    enableTextFieldEditMode?: boolean;
-    enablePagination?: boolean;
-    pageSize?: number;
-    onExcelExport?: any;
+    enableSave?: boolean; // enable Save option
+    enableRowEdit?: boolean; // enable row level edit
+    enableColumnEdit?: boolean; // enable column level edit
+    enableBulkEdit?: boolean; // enable bulk edit
+    enableCellEdit?: boolean; // enable cell level edit
+    onGridSelectionChange?: any; // callback hook to send grid data on grid selection change
+    onGridSave?:any // callback hook to send grid data to consumer on click of Save
+    enableGridRowsDelete? : boolean; // enable row delete
+    enableGridRowsAdd?: boolean; // enable row add
+    enableTextFieldEditMode?: boolean; // enable edit mode -> mode in which the whole grid is in editable state
+    onExcelExport?: any; // callback hook which sends grid data to implement custom export functionality
     height?: string;
     width? : string;
     position?: string;
-    enableUnsavedEditIndicator?: boolean;
+    enableUnsavedEditIndicator?: boolean; // enable icon to indicate if grid has any edits which have not been submitted
 }
 ```
